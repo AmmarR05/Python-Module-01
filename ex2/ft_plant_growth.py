@@ -1,11 +1,15 @@
+
 class Plant:
-    def __init__(self, name, height, age):
+    def __init__(self, name, height, days_old):
         self.name = name
         self.height = height
-        self.days_old = age
+        self.days_old = days_old
 
     def show(self):
-        print(f"{self.name}: {round(self.height, 1)}cm, {self.days_old} days old")
+        print(
+            f"{self.name}: {round(self.height, 1)}cm, "
+            f"{self.days_old} days old"
+        )
 
     def grow(self):
         self.height += 0.8
